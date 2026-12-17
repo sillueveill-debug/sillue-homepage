@@ -1,0 +1,71 @@
+backend:
+  name: github
+  repo: sillueveill-debug/sillue-homepage
+  branch: main
+  # GitHub OAuth must be configured before CMS login is enabled.
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+site_url: "https://YOUR-NETLIFY-SITE.netlify.app"
+display_url: "https://YOUR-NETLIFY-SITE.netlify.app"
+slug:
+  encoding: "unicode"
+  clean_accents: true
+  sanitize_replacement: "-"
+collections:
+  - name: "site"
+    label: "홈페이지 콘텐츠"
+    files:
+      - name: "homepage"
+        label: "메인 홈페이지"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - {label: "브랜드명", name: "brand", widget: "string"}
+          - {label: "메인 상단 문구", name: "eyebrow", widget: "string"}
+          - {label: "메인 제목", name: "heroTitle", widget: "text"}
+          - {label: "메인 소개", name: "heroText", widget: "text"}
+          - {label: "ABOUT 섹션 라벨", name: "aboutKicker", widget: "string"}
+          - {label: "ABOUT 영문 제목", name: "aboutLead", widget: "text"}
+          - {label: "ABOUT 소개 1", name: "aboutParagraph1", widget: "text"}
+          - {label: "ABOUT 소개 2", name: "aboutParagraph2", widget: "text"}
+          - {label: "포트폴리오 라벨", name: "portfolioKicker", widget: "string"}
+          - {label: "포트폴리오 제목", name: "portfolioTitle", widget: "text"}
+          - {label: "포트폴리오 소개", name: "portfolioText", widget: "text"}
+          - label: "포트폴리오 사진"
+            name: "gallery"
+            widget: "list"
+            fields:
+              - {label: "사진", name: "image", widget: "image"}
+              - {label: "대체 텍스트", name: "alt", widget: "string"}
+              - {label: "캡션", name: "caption", widget: "string"}
+              - {label: "장소/설명", name: "location", widget: "string"}
+          - {label: "브랜드 메시지", name: "statementTitle", widget: "text"}
+          - {label: "브랜드 메시지 설명", name: "statementText", widget: "text"}
+          - {label: "상품 섹션 라벨", name: "serviceKicker", widget: "string"}
+          - {label: "상품 섹션 제목", name: "serviceTitle", widget: "string"}
+          - {label: "상품 섹션 설명", name: "serviceText", widget: "text"}
+          - label: "상품 구성"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "상품 라벨", name: "tag", widget: "string"}
+              - {label: "상품명", name: "name", widget: "string"}
+              - {label: "상품 설명", name: "description", widget: "text"}
+              - {label: "촬영 범위", name: "detail", widget: "string"}
+          - {label: "상품 하단 안내", name: "serviceFootnote", widget: "text"}
+          - {label: "예약 절차 라벨", name: "processKicker", widget: "string"}
+          - {label: "예약 절차 제목", name: "processTitle", widget: "text"}
+          - {label: "예약 절차 소개", name: "processText", widget: "text"}
+          - label: "예약 절차 단계"
+            name: "steps"
+            widget: "list"
+            fields:
+              - {label: "번호", name: "number", widget: "string"}
+              - {label: "단계명", name: "title", widget: "string"}
+              - {label: "설명", name: "description", widget: "text"}
+          - {label: "문의 섹션 라벨", name: "contactKicker", widget: "string"}
+          - {label: "문의 섹션 제목", name: "contactTitle", widget: "text"}
+          - {label: "문의 안내", name: "contactText", widget: "text"}
+          - {label: "카카오 채널 URL", name: "kakaoUrl", widget: "string", required: false}
+          - {label: "푸터 문구 1", name: "footerLine1", widget: "string"}
+          - {label: "푸터 문구 2", name: "footerLine2", widget: "string"}
