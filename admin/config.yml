@@ -5,8 +5,8 @@ backend:
   # GitHub OAuth must be configured before CMS login is enabled.
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
-site_url: "https://YOUR-NETLIFY-SITE.netlify.app"
-display_url: "https://YOUR-NETLIFY-SITE.netlify.app"
+site_url: "https://sillue-homepage.netlify.app"
+display_url: "https://sillue-homepage.netlify.app"
 slug:
   encoding: "unicode"
   clean_accents: true
