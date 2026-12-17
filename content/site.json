@@ -1,0 +1,43 @@
+{
+  "brand": "Sillue",
+  "eyebrow": "iPhone wedding photography · Seoul, Korea",
+  "heroTitle": "Keep the\nfeeling.",
+  "heroText": "가장 가까운 자리에서, 가장 솔직한 순간을 기록합니다.\n두 사람의 하루가 오래도록 선명하게 남도록.",
+  "aboutKicker": "01 — About sillu.e",
+  "aboutLead": "Not just how it looked.\nHow it felt.",
+  "aboutParagraph1": "실루에는 이수현과 김주헌, 두 대표작가가 직접 상담하고 촬영하며 보정하는 아이폰 웨딩 스냅 브랜드입니다.",
+  "aboutParagraph2": "정해진 장면뿐 아니라 그날의 표정과 온도, 가까이에서만 만날 수 있는 작은 순간까지. 두 작가의 시선으로 하루를 기록합니다.",
+  "portfolioKicker": "02 — Selected moments",
+  "portfolioTitle": "Little moments,\nlasting memories.",
+  "portfolioText": "두 사람의 하루에서 발견한 장면들.\n실루에의 시선으로 기록한 순간을 만나보세요.",
+  "gallery": [
+    {"image":"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85","alt":"웨딩 세리머니","caption":"01 / The ceremony","location":"Seoul"},
+    {"image":"https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85","alt":"웨딩 커플","caption":"02 / Together","location":"Wedding day"},
+    {"image":"https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1000&q=85","alt":"웨딩 디테일","caption":"03 / The details","location":"In between"}
+  ],
+  "statementTitle": "“완벽한 장면보다,\n다시 보고 싶은 순간을.”",
+  "statementText": "당신의 결혼식이 당신다운 하루로 기억될 수 있도록.\n실루에는 가까운 거리에서 진심을 담아 기록합니다.",
+  "serviceKicker": "03 — Our service",
+  "serviceTitle": "Made for your day.",
+  "serviceText": "예식의 흐름과 필요한 기록에 맞춰\n두 가지 촬영 구성을 준비했습니다.",
+  "services": [
+    {"tag":"01 / TWO PHOTOGRAPHERS","name":"MAIN","description":"대표작가 2인이 함께하는 촬영 구성. 예식 전부터 홀 퇴장까지, 다양한 시선으로 하루를 풍성하게 기록합니다.","detail":"90 MIN BEFORE CEREMONY — EXIT"},
+    {"tag":"02 / ONE PHOTOGRAPHER","name":"BASIC","description":"대표작가 1인이 함께하는 촬영 구성. 예식 전부터 원판 촬영까지, 꼭 필요한 순간을 밀도 있게 담습니다.","detail":"90 MIN BEFORE CEREMONY — FORMAL PORTRAITS"}
+  ],
+  "serviceFootnote": "상품별 세부 구성과 예약 가능 일정은 카카오 채널 상담을 통해 안내드립니다.",
+  "processKicker": "04 — How to book",
+  "processTitle": "From hello\nto your day.",
+  "processText": "문의부터 촬영, 결과물 전달까지\n차근차근 함께합니다.",
+  "steps": [
+    {"number":"01","title":"Inquiry","description":"카카오 채널로 예식 날짜와 장소를 알려주세요. 일정 확인 후 가능한 촬영 구성을 안내합니다."},
+    {"number":"02","title":"Booking","description":"상품과 예약 내용을 확인하고 계약서 작성 및 예약금 입금을 진행합니다."},
+    {"number":"03","title":"Wedding day","description":"두 분의 예식 흐름에 맞춰 가까운 자리에서 자연스럽게 기록합니다."},
+    {"number":"04","title":"Delivery","description":"촬영 후 안내된 일정에 따라 원본과 보정 결과물을 전달합니다."}
+  ],
+  "contactKicker": "05 — Let's make a memory",
+  "contactTitle": "Your day,\nin our frame.",
+  "contactText": "예식 날짜와 장소를 알려주시면\n예약 가능 여부와 촬영 구성을 안내해 드립니다.",
+  "kakaoUrl": "",
+  "footerLine1": "IPHONE WEDDING SNAP",
+  "footerLine2": "SEOUL · KOREA"
+}
