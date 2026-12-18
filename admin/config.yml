@@ -24,6 +24,7 @@ collections:
           - {label: "메인 상단 문구", name: "eyebrow", widget: "string"}
           - {label: "메인 제목", name: "heroTitle", widget: "text"}
           - {label: "메인 소개", name: "heroText", widget: "text"}
+          - {label: "메인 배너 사진", name: "heroImage", widget: "image", required: false}
           - {label: "ABOUT 섹션 라벨", name: "aboutKicker", widget: "string"}
           - {label: "ABOUT 영문 제목", name: "aboutLead", widget: "text"}
           - {label: "ABOUT 소개 1", name: "aboutParagraph1", widget: "text"}
