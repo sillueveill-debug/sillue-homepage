@@ -29,6 +29,7 @@ collections:
           - {label: "ABOUT 영문 제목", name: "aboutLead", widget: "text"}
           - {label: "ABOUT 소개 1", name: "aboutParagraph1", widget: "text"}
           - {label: "ABOUT 소개 2", name: "aboutParagraph2", widget: "text"}
+          - {label: "ABOUT 섹션 사진", name: "aboutImage", widget: "image", required: false}
           - {label: "포트폴리오 라벨", name: "portfolioKicker", widget: "string"}
           - {label: "포트폴리오 제목", name: "portfolioTitle", widget: "text"}
           - {label: "포트폴리오 소개", name: "portfolioText", widget: "text"}
