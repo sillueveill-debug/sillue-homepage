@@ -13,22 +13,28 @@
   "portfolioText": "두 사람의 하루에서 발견한 장면들.\n실루에의 시선으로 기록한 순간을 만나보세요.",
   "gallery": [
     {
-      "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85",
+      "image": "/images/uploads/7a11a107-3de9-4f18-9fa6-86cf724be2b2-photo-20c21f54-7a63-4818-af48-06356422be34.jpg",
       "alt": "웨딩 세리머니",
       "caption": "01 / The ceremony",
       "location": "Seoul"
     },
     {
-      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85",
+      "image": "/images/uploads/e744941b-b6e0-4c04-847c-79a9234b08b3-photo-6f4d8b53-a528-4b9a-878d-1babce1acddb.jpg",
       "alt": "웨딩 커플",
       "caption": "02 / Together",
       "location": "Wedding day"
     },
     {
-      "image": "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1000&q=85",
+      "image": "/images/uploads/13eaae0b-5960-423b-83a2-0ce3f154d0e2-photo-35a5d196-3a7b-4bef-bb6b-5b2225a0f4c8.jpg",
       "alt": "웨딩 디테일",
       "caption": "03 / The details",
       "location": "In between"
+    },
+    {
+      "alt": "웨딩 순간",
+      "caption": "04 / The moment",
+      "location": "Wedding day",
+      "image": "/images/uploads/05c4f129-0f07-4724-887e-9dc35b6b6a49-photo-35a63639-06cb-4f84-825e-d770362ed3e0.jpg"
     }
   ],
   "statementTitle": "“완벽한 장면보다,\n다시 보고 싶은 순간을.”",
